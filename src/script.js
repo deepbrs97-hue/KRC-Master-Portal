@@ -59,7 +59,10 @@ const users = {
 
     "TYRE Management": {
         password: "12345", role: "user",
-        pages: ["TYRE Management system", "DOC PDF", "Leave", "Bulk Doc", "Pack truck Doc"]
+        pages: [
+            "TYRE Management system", "DOC PDF", "Leave",
+            "Bulk Doc", "Pack truck Doc", "Indent Management"
+        ]
     },
 
     Bullet: {
