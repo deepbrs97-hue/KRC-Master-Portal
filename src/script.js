@@ -60,8 +60,13 @@ const users = {
     "TYRE Management": {
         password: "12345", role: "user",
         pages: [
-            "TYRE Management system", "DOC PDF", "Leave",
-            "Bulk Doc", "Pack truck Doc", "Indent Management"
+            "TYRE Management system",
+            "DOC PDF",
+            "Leave",
+            "Bulk Doc",
+            "Pack truck Doc",
+            "Indent Management",
+            "Breakdown details"
         ]
     },
 
