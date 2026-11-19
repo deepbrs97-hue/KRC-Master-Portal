@@ -54,7 +54,7 @@ const users = {
             "Pack truck trips payment & bulk trips, diesel details",
             "Accident details", "TYRE Management system",
             "Vehicle Maintenance System", "Angul Trips & Diesel details", "Loan details",
-            "Bulk trips details"
+            "Bulk trips details", "Bullet TCN Penalty", "Challan Details"
         ]
     },
 
