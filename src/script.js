@@ -40,7 +40,8 @@ const users = {
         password: "23456", role: "user",
         pages: [
             "HR", "DOC PDF", "Bulk Doc", "Pack truck Doc", "Leave",
-            "Breakdown details", "Pack truck trips details", "Bulk trips details"
+            "Breakdown details", "Pack truck trips details",
+            "Bulk trips details", "Driver details"
         ]
     },
 
@@ -49,24 +50,19 @@ const users = {
         pages: [
             "DOC PDF", "Leave", "Bulk Doc", "Pack truck Doc",
             "Indent Management",
-            "Bulk trips details",
             "Pack truck Diesel details", "Pack truck trips details",
             "Pack truck trips payment & bulk trips, diesel details",
             "Accident details", "TYRE Management system",
-            "Vehicle Maintenance System", "Angul Trips & Diesel details", "Loan details"
+            "Vehicle Maintenance System", "Angul Trips & Diesel details", "Loan details",
+            "Bulk trips details"
         ]
     },
 
     "TYRE Management": {
         password: "12345", role: "user",
         pages: [
-            "TYRE Management system",
-            "DOC PDF",
-            "Leave",
-            "Bulk Doc",
-            "Pack truck Doc",
-            "Indent Management",
-            "Breakdown details"
+            "TYRE Management system", "DOC PDF", "Leave", "Bulk Doc",
+            "Pack truck Doc", "Indent Management", "Breakdown details"
         ]
     },
 
